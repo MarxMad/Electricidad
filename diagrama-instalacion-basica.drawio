@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" modified="2026-04-27T20:20:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="instalacion-basica" name="Instalacion Basica">
+    <mxGraphModel dx="1280" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="medidor" value="Red / Medidor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="140" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="principal" value="Interruptor principal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="260" y="120" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="tablero" value="Tablero / Centro de carga" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="500" y="100" width="190" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="breaker-luz" value="Breaker luz (15A)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="70" width="160" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="breaker-toma" value="Breaker tomas (20A)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="760" y="150" width="170" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="switch" value="Interruptor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="990" y="60" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="foco" value="Foco" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="55" width="90" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="toma1" value="Toma 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="990" y="145" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="toma2" value="Toma 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="145" width="110" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="Fase" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="medidor" target="principal">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="Fase" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="principal" target="tablero">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="tablero" target="breaker-luz">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="tablero" target="breaker-toma">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="Fase" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="breaker-luz" target="switch">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="Retorno" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="switch" target="foco">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="Linea de tomas" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="breaker-toma" target="toma1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="" style="endArrow=block;html=1;strokeWidth=2;" edge="1" parent="1" source="toma1" target="toma2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

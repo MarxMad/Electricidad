@@ -1,0 +1,37 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Modelo 3D basico de tablero electrico (wireframe)'), '2;1');
+FILE_NAME('modelo-tablero-basico.step','2026-04-27T20:21:00',('Codex'),('Cursor'),'Codex','Codex','');
+FILE_SCHEMA(('CONFIG_CONTROL_DESIGN'));
+ENDSEC;
+DATA;
+#10 = CARTESIAN_POINT('',(0.0,0.0,0.0));
+#11 = CARTESIAN_POINT('',(300.0,0.0,0.0));
+#12 = CARTESIAN_POINT('',(300.0,200.0,0.0));
+#13 = CARTESIAN_POINT('',(0.0,200.0,0.0));
+#14 = CARTESIAN_POINT('',(0.0,0.0,80.0));
+#15 = CARTESIAN_POINT('',(300.0,0.0,80.0));
+#16 = CARTESIAN_POINT('',(300.0,200.0,80.0));
+#17 = CARTESIAN_POINT('',(0.0,200.0,80.0));
+
+#30 = POLYLINE('',(#10,#11,#12,#13,#10));
+#31 = POLYLINE('',(#14,#15,#16,#17,#14));
+#32 = POLYLINE('',(#10,#14));
+#33 = POLYLINE('',(#11,#15));
+#34 = POLYLINE('',(#12,#16));
+#35 = POLYLINE('',(#13,#17));
+
+#40 = GEOMETRIC_CURVE_SET('',(#30,#31,#32,#33,#34,#35));
+
+#100 = AXIS2_PLACEMENT_3D('',#10,$,$);
+#101 = (GEOMETRIC_REPRESENTATION_CONTEXT(3) REPRESENTATION_CONTEXT('3D Context','Model'));
+#102 = SHAPE_REPRESENTATION('TableroWireframe',(#40),#101);
+#103 = PRODUCT_DEFINITION_SHAPE('','',#104);
+#104 = PRODUCT_DEFINITION('design','',#105,#108);
+#105 = PRODUCT_DEFINITION_FORMATION('','',#106);
+#106 = PRODUCT('Tablero electrico','Modelo conceptual','',(#107));
+#107 = PRODUCT_CONTEXT('part',$,'mechanical');
+#108 = PRODUCT_DEFINITION_CONTEXT('part definition',$,'design');
+#109 = SHAPE_DEFINITION_REPRESENTATION(#103,#102);
+ENDSEC;
+END-ISO-10303-21;
